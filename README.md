@@ -28,11 +28,15 @@ A aplicação permite gerenciar produtos, controlar quantidades, acompanhar o es
 - Cálculo automático do subtotal.
 - Armazenamento dos dados utilizando LocalStorage.
 
-## 💻 Como executar o projeto
+## 🌐 Acesse o projeto online
+🔗 **[Ver demonstração ao vivo no GitHub Pages](https://sthefanedev.github.io/avaliacao-3-carrinho-de-compras/)**
 
+## 💻 Como executar localmente
 1. Clone ou baixe este repositório.
 2. Abra a pasta do projeto no Visual Studio Code.
 3. Abra o arquivo `index.html` no navegador.
+
+> **Dica:** Você também pode utilizar a extensão **Live Server** no VS Code para executar o projeto localmente.
 
 **Dica:** Você também pode utilizar a extensão Live Server no VS Code para executar o projeto localmente.
 
