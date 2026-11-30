@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prototipo de carrinho de compras com HTML, CSS e JavaScript." />
+  <title>Design &amp; Code — Carrinho de Compras (ABC Tech)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <div class="marca">
+        <span class="selo-marca">DESIGN &amp; CODE</span>
+        <span class="handle-marca">@sthefanedev</span>
+      </div>
+      <h1>Módulo de Carrinho de Compras — ABC Tech</h1>
+      <p class="subtitulo">
+        Protótipo front-end com HTML5, CSS3 e JavaScript focado em design centrado no usuário
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="vitrine" aria-labelledby="titulo-vitrine">
+      <div class="cabecalho-secao">
+        <h2 id="titulo-vitrine">Produtos disponíveis</h2>
+        <span>Pequenos comércios • Catálogo demo</span>
+      </div>
+      <div id="lista-produtos" class="grid-produtos"></div>
+    </section>
+
+    <aside class="carrinho" aria-label="Carrinho de compras">
+      <div class="cabecalho-secao">
+        <h2>Seu carrinho</h2>
+        <span>Estado em tempo real</span>
+      </div>
+      <div id="itens-carrinho" class="itens-carrinho" aria-live="polite"></div>
+      <div id="resumo-carrinho" class="resumo-carrinho" aria-live="polite"></div>
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    <p>Design &amp; Code • Desenvolvido por sthefanedev</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
